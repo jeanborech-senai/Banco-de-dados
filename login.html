@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Login - Estoque</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+    <div class="container">
+        <h1>
+            📦 Controle de Estoque
+        </h1>
+
+        <h2>
+            Login
+        </h2>
+        <input id="email" type="email" placeholder="Digite seu email">
+        <input id="senha" type="password" placeholder="Digite sua senha">
+
+        <button onclick="login()">
+
+            Entrar
+
+        </button>
+
+        <p id="mensagem"></p>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/conexao.js"></script>
+    <script src="js/login.js"></script>
+
+</body>
+
+</html>
